@@ -8,10 +8,10 @@ with open("input.txt", "r") as f:
     for i in range(1,min(width, height)):
         for x in range(width-i):
             for y in range(height-i):
-                if (map[y][x]    == '#' and
-                   map[y+i][x]   == '#' and
-                   map[y][x+i]   == '#' and
-                   map[y+i][x+i] == '#'):
+                if (map[y][x]     == '#' and
+                    map[y+i][x]   == '#' and
+                    map[y][x+i]   == '#' and
+                    map[y+i][x+i] == '#'):
                     squares += 1
 
 print(squares)
