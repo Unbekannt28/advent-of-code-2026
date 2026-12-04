@@ -46,7 +46,5 @@ with open("input.txt", "r") as f:
                 total_length += len(p)
                 gefunden = True
                 break
-        if not gefunden:
-            print(barcode, "nichts gefunden")
 
 print(total_length)
