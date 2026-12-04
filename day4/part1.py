@@ -39,12 +39,10 @@ with open("input.txt", "r") as f:
             total_length += 1
             continue
 
-        gefunden = False
         # all other barcodes
         for p in get_permutations(alph, len(barcode)):
             if matches(p, barcode):
                 total_length += len(p)
-                gefunden = True
                 break
 
 print(total_length)
